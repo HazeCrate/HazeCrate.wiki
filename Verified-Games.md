@@ -33,3 +33,5 @@ The following DOS games have been verified to launch using HazeCrate.
 * X-COM: Terror from the Deep
 * X-COM: UFO Defense
 * Zork Anthology
+
+## GOG
